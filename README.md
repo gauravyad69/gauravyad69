@@ -87,7 +87,7 @@
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-417%20hrs%2053%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-251%20hrs%2011%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-251%20hrs%2015%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
@@ -95,7 +95,7 @@
 
 > 📦 1.3 MB Used in GitHub's Storage 
  > 
-> 🏆 578 Contributions in the Year 2026
+> 🏆 583 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -106,21 +106,21 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                338 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.98 % 
-🌆 Daytime                1233 commits        ████████░░░░░░░░░░░░░░░░░   32.78 % 
-🌃 Evening                1880 commits        ████████████░░░░░░░░░░░░░   49.97 % 
-🌙 Night                  311 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.27 % 
+🌞 Morning                342 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.08 % 
+🌆 Daytime                1233 commits        ████████░░░░░░░░░░░░░░░░░   32.73 % 
+🌃 Evening                1881 commits        ████████████░░░░░░░░░░░░░   49.93 % 
+🌙 Night                  311 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.26 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   467 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.41 % 
-Tuesday                  408 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.85 % 
-Wednesday                682 commits         █████░░░░░░░░░░░░░░░░░░░░   18.13 % 
-Thursday                 561 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.91 % 
-Friday                   504 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.40 % 
-Saturday                 630 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.75 % 
-Sunday                   510 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.56 % 
+Monday                   467 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.40 % 
+Tuesday                  408 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.83 % 
+Wednesday                687 commits         █████░░░░░░░░░░░░░░░░░░░░   18.24 % 
+Thursday                 561 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.89 % 
+Friday                   504 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.38 % 
+Saturday                 630 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.72 % 
+Sunday                   510 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.54 % 
 ```
 
 
@@ -130,47 +130,47 @@ Sunday                   510 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Kathmandu
 
 💬 Programming Languages: 
-Python                   1 hr 18 mins        ██████░░░░░░░░░░░░░░░░░░░   23.24 % 
-PHP                      1 hr 1 min          █████░░░░░░░░░░░░░░░░░░░░   18.04 % 
-Image (png)              56 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.68 % 
-Dart                     44 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.25 % 
-JavaScript               16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.99 % 
+Python                   1 hr 18 mins        █████████░░░░░░░░░░░░░░░░   36.07 % 
+Image (png)              47 mins             █████░░░░░░░░░░░░░░░░░░░░   21.66 % 
+JavaScript               16 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.74 % 
+PHP                      14 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.59 % 
+Other                    11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.05 % 
 
 🔥 Editors: 
-Opencode Cli             4 hrs 40 mins       █████████████████████░░░░   82.95 % 
-OpenCode                 57 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.05 % 
+Opencode Cli             2 hrs 45 mins       ███████████████████░░░░░░   76.10 % 
+OpenCode                 52 mins             ██████░░░░░░░░░░░░░░░░░░░   23.90 % 
 
 🐱‍💻 Projects: 
-eclassify                2 hrs 36 mins       ████████████░░░░░░░░░░░░░   46.24 % 
-mrhell                   2 hrs 23 mins       ███████████░░░░░░░░░░░░░░   42.37 % 
-karkhoj                  35 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.52 % 
-autoshareapply           2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.82 % 
-dotfiles                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
+mrhell                   2 hrs 19 mins       ████████████████░░░░░░░░░   64.07 % 
+eclassify                41 mins             █████░░░░░░░░░░░░░░░░░░░░   19.01 % 
+karkhoj                  33 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.56 % 
+autoshareapply           2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.28 % 
+dotfiles                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
 
 💻 Operating System: 
-Linux                    5 hrs 38 mins       █████████████████████████   100.00 % 
+Linux                    3 hrs 38 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 5 hrs 38 mins (100.0%)
+⏱ AI Coding Time: 3 hrs 38 mins (100.0%)
 
-✍️ 1,351 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 1,188 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 3,761,176 Input Tokens, 336,494 Output Tokens
+🔤 2,254,379 Input Tokens, 258,606 Output Tokens
 
-💵 $235.82 Estimated AI Cost This Week
+💵 $238.26 Estimated AI Cost This Week
 
-🧠 15 AI Sessions, 56 AI Prompts
+🧠 13 AI Sessions, 44 AI Prompts
 
 Tencent Hy               1,001 lines         █████████████████████████   100.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 554 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
+📄 Detailed Prompter — average 687 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
@@ -191,7 +191,7 @@ Java                     4 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/gauravyad69/gauravyad69/main/assets/bar_graph.png)
 
 
- Last Updated on 01/12/2026 08:40:10 UTC
+ Last Updated on 02/12/2026 15:16:19 UTC
 <!--END_SECTION:waka-->
 </div>
 ---
