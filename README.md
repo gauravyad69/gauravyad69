@@ -130,46 +130,46 @@ Sunday                   510 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Kathmandu
 
 💬 Programming Languages: 
-TypeScript               4 hrs 12 mins       ██████████████░░░░░░░░░░░   54.25 % 
-Markdown                 48 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.40 % 
-Image (png)              38 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.31 % 
-Python                   38 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.29 % 
-Other                    32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.90 % 
+TypeScript               4 hrs 12 mins       ███████████████████░░░░░░   74.38 % 
+Markdown                 44 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.25 % 
+Other                    24 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.34 % 
+JavaScript               12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.59 % 
+JSON                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.79 % 
 
 🔥 Editors: 
-Opencode Cli             6 hrs 25 mins       █████████████████████░░░░   82.86 % 
-OpenCode                 1 hr 19 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.14 % 
+Opencode Cli             4 hrs 46 mins       █████████████████████░░░░   84.28 % 
+OpenCode                 53 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.72 % 
 
 🐱‍💻 Projects: 
-dmall                    5 hrs 14 mins       █████████████████░░░░░░░░   67.54 % 
-mrhell                   1 hr 38 mins        █████░░░░░░░░░░░░░░░░░░░░   21.16 % 
-karkhoj                  37 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.05 % 
-eclassify                15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.25 % 
+dmall                    5 hrs 14 mins       ███████████████████████░░   92.59 % 
+karkhoj                  12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.54 % 
+mrhell                   9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.73 % 
+eclassify                3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.13 % 
 Unknown Project          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 💻 Operating System: 
-Linux                    7 hrs 45 mins       █████████████████████████   100.00 % 
+Linux                    5 hrs 39 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 7 hrs 45 mins (100.0%)
+⏱ AI Coding Time: 5 hrs 39 mins (100.0%)
 
-✍️ 1,206 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 956 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 8,117,815 Input Tokens, 594,883 Output Tokens
+🔤 6,540,630 Input Tokens, 441,871 Output Tokens
 
-💵 $493.52 Estimated AI Cost This Week
+💵 $373.88 Estimated AI Cost This Week
 
-🧠 19 AI Sessions, 82 AI Prompts
+🧠 13 AI Sessions, 58 AI Prompts
 
 Tencent Hy               0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 636 characters per prompt
+📄 Detailed Prompter — average 522 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -191,7 +191,7 @@ Java                     4 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/gauravyad69/gauravyad69/main/assets/bar_graph.png)
 
 
- Last Updated on 05/12/2026 01:10:41 UTC
+ Last Updated on 06/12/2026 00:24:53 UTC
 <!--END_SECTION:waka-->
 </div>
 ---
