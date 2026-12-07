@@ -85,9 +85,9 @@
 <div align="center">
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-422%20hrs%2056%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-423%20hrs%2056%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-256%20hrs%2029%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-258%20hrs%2019%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
@@ -95,7 +95,7 @@
 
 > 📦 1.3 MB Used in GitHub's Storage 
  > 
-> 🏆 585 Contributions in the Year 2026
+> 🏆 587 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -107,20 +107,20 @@
 
 ```text
 🌞 Morning                342 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.07 % 
-🌆 Daytime                1233 commits        ████████░░░░░░░░░░░░░░░░░   32.71 % 
-🌃 Evening                1883 commits        ████████████░░░░░░░░░░░░░   49.96 % 
+🌆 Daytime                1235 commits        ████████░░░░░░░░░░░░░░░░░   32.75 % 
+🌃 Evening                1883 commits        ████████████░░░░░░░░░░░░░   49.93 % 
 🌙 Night                  311 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.25 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   467 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.39 % 
-Tuesday                  408 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.83 % 
-Wednesday                689 commits         █████░░░░░░░░░░░░░░░░░░░░   18.28 % 
+Monday                   467 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.38 % 
+Tuesday                  408 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.82 % 
+Wednesday                689 commits         █████░░░░░░░░░░░░░░░░░░░░   18.27 % 
 Thursday                 561 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.88 % 
 Friday                   504 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.37 % 
-Saturday                 630 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.72 % 
-Sunday                   510 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.53 % 
+Saturday                 630 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.71 % 
+Sunday                   512 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.58 % 
 ```
 
 
@@ -130,46 +130,48 @@ Sunday                   510 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Kathmandu
 
 💬 Programming Languages: 
-TypeScript               4 hrs 12 mins       ███████████████████░░░░░░   74.38 % 
-Markdown                 44 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.25 % 
-Other                    24 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.34 % 
-JavaScript               12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.59 % 
-JSON                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.79 % 
+TypeScript               4 hrs 12 mins       ██████████████░░░░░░░░░░░   57.39 % 
+Other                    1 hr 5 mins         ████░░░░░░░░░░░░░░░░░░░░░   14.85 % 
+Markdown                 44 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.22 % 
+Image (png)              25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.88 % 
+JSON                     16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.76 % 
 
 🔥 Editors: 
-Opencode Cli             4 hrs 46 mins       █████████████████████░░░░   84.28 % 
-OpenCode                 53 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.72 % 
+Opencode Cli             6 hrs 6 mins        █████████████████████░░░░   83.26 % 
+OpenCode                 1 hr 13 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.74 % 
 
 🐱‍💻 Projects: 
-dmall                    5 hrs 14 mins       ███████████████████████░░   92.59 % 
-karkhoj                  12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.54 % 
-mrhell                   9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.73 % 
-eclassify                3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.13 % 
-Unknown Project          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+dmall                    5 hrs 14 mins       ██████████████████░░░░░░░   71.44 % 
+mrhell                   50 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.49 % 
+milandaikopresentation   43 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.86 % 
+openlux_spendcalculation 13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.15 % 
+karkhoj                  12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.73 % 
 
 💻 Operating System: 
-Linux                    5 hrs 39 mins       █████████████████████████   100.00 % 
+Linux                    7 hrs 19 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 5 hrs 39 mins (100.0%)
+⏱ AI Coding Time: 7 hrs 19 mins (100.0%)
 
-✍️ 956 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 1,098 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 6,540,630 Input Tokens, 441,871 Output Tokens
+🔤 7,166,433 Input Tokens, 672,434 Output Tokens
 
-💵 $373.88 Estimated AI Cost This Week
+💵 $426.17 Estimated AI Cost This Week
 
-🧠 13 AI Sessions, 58 AI Prompts
+🧠 17 AI Sessions, 72 AI Prompts
 
 Tencent Hy               0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Savant                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 522 characters per prompt
+📝 Concise Prompter — average 452 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -191,7 +193,7 @@ Java                     4 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/gauravyad69/gauravyad69/main/assets/bar_graph.png)
 
 
- Last Updated on 06/12/2026 00:24:53 UTC
+ Last Updated on 07/12/2026 00:29:43 UTC
 <!--END_SECTION:waka-->
 </div>
 ---
