@@ -85,9 +85,9 @@
 <div align="center">
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-426%20hrs%2042%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-427%20hrs%208%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-261%20hrs%2031%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-261%20hrs%2057%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -130,40 +130,40 @@ Sunday                   512 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Kathmandu
 
 💬 Programming Languages: 
-Other                    1 hr 16 mins        ██████░░░░░░░░░░░░░░░░░░░   25.26 % 
-Image (png)              52 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.13 % 
-Markdown                 37 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.44 % 
-JavaScript               37 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.17 % 
-CSS                      31 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.48 % 
+Other                    1 hr 15 mins        ██████░░░░░░░░░░░░░░░░░░░   22.96 % 
+Image (png)              52 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.84 % 
+CSS                      38 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.74 % 
+JavaScript               38 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.69 % 
+Markdown                 37 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.51 % 
 
 🔥 Editors: 
-Opencode Cli             3 hrs 45 mins       ██████████████████░░░░░░░   73.92 % 
-OpenCode                 1 hr 15 mins        ██████░░░░░░░░░░░░░░░░░░░   24.78 % 
-Copilot CLI              3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.30 % 
+Opencode Cli             4 hrs 8 mins        ███████████████████░░░░░░   75.55 % 
+OpenCode                 1 hr 16 mins        ██████░░░░░░░░░░░░░░░░░░░   23.24 % 
+Copilot CLI              3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.20 % 
 
 🐱‍💻 Projects: 
-milandai_kogfko_lagi_webs2 hrs 4 mins        ██████████░░░░░░░░░░░░░░░   40.79 % 
-mrhell                   1 hr 13 mins        ██████░░░░░░░░░░░░░░░░░░░   24.01 % 
-milandaikopresentation   44 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.58 % 
-us                       42 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.88 % 
-openlux_spendcalculation 13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.55 % 
+milandai_kogfko_lagi_webs2 hrs 12 mins       ██████████░░░░░░░░░░░░░░░   40.21 % 
+mrhell                   1 hr 29 mins        ███████░░░░░░░░░░░░░░░░░░   27.22 % 
+milandaikopresentation   44 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.49 % 
+us                       42 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.85 % 
+openlux_spendcalculation 13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.21 % 
 
 💻 Operating System: 
-Linux                    5 hrs 4 mins        █████████████████████████   100.00 % 
+Linux                    5 hrs 29 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 5 hrs 4 mins (100.0%)
+⏱ AI Coding Time: 5 hrs 29 mins (100.0%)
 
-✍️ 2,906 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 2,991 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 4,948,625 Input Tokens, 1,049,203 Output Tokens
+🔤 5,264,610 Input Tokens, 1,067,911 Output Tokens
 
-💵 $201.49 Estimated AI Cost This Week
+💵 $217.71 Estimated AI Cost This Week
 
-🧠 18 AI Sessions, 55 AI Prompts
+🧠 19 AI Sessions, 63 AI Prompts
 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Tencent Hy               0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
@@ -173,7 +173,7 @@ Haiku                    0 lines             ░░░░░░░░░░░�
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 282 characters per prompt
+📝 Concise Prompter — average 252 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -195,7 +195,7 @@ Java                     4 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/gauravyad69/gauravyad69/main/assets/bar_graph.png)
 
 
- Last Updated on 10/12/2026 07:50:34 UTC
+ Last Updated on 11/12/2026 09:21:52 UTC
 <!--END_SECTION:waka-->
 </div>
 ---
