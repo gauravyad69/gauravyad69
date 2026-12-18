@@ -85,9 +85,9 @@
 <div align="center">
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-444%20hrs%2048%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-445%20hrs%2041%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-281%20hrs%2054%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-282%20hrs%2048%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -130,39 +130,39 @@ Sunday                   534 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Kathmandu
 
 💬 Programming Languages: 
-Markdown                 6 hrs 55 mins       █████████░░░░░░░░░░░░░░░░   34.64 % 
-TypeScript               2 hrs 58 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.93 % 
-Other                    1 hr 56 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.76 % 
-Image (png)              1 hr 34 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.87 % 
-Kotlin                   1 hr 27 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.28 % 
+Markdown                 6 hrs 55 mins       ████████░░░░░░░░░░░░░░░░░   32.57 % 
+TypeScript               2 hrs 58 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.01 % 
+Other                    2 hrs 4 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.75 % 
+Image (png)              2 hrs               ██░░░░░░░░░░░░░░░░░░░░░░░   09.46 % 
+Kotlin                   1 hr 27 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.83 % 
 
 🔥 Editors: 
-OpenCode                 17 hrs 51 mins      ██████████████████████░░░   89.40 % 
-Opencode Cli             2 hrs 6 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.60 % 
+OpenCode                 18 hrs 9 mins       █████████████████████░░░░   85.35 % 
+Opencode Cli             3 hrs 7 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.65 % 
 
 🐱‍💻 Projects: 
-maxter                   7 hrs 39 mins       ██████████░░░░░░░░░░░░░░░   38.36 % 
-edge_enhancer_react      2 hrs 8 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.71 % 
-karkhoj                  2 hrs 3 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.27 % 
-erp                      1 hr 59 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   10.00 % 
-milandai_kogfko_lagi_webs1 hr 30 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.59 % 
+maxter                   7 hrs 39 mins       █████████░░░░░░░░░░░░░░░░   36.00 % 
+karkhoj                  2 hrs 55 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.71 % 
+edge_enhancer_react      2 hrs 8 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.05 % 
+erp                      1 hr 59 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.38 % 
+milandai_kogfko_lagi_webs1 hr 21 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.41 % 
 
 💻 Operating System: 
-Linux                    19 hrs 58 mins      █████████████████████████   100.00 % 
+Linux                    21 hrs 16 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 19 hrs 58 mins (100.0%)
+⏱ AI Coding Time: 21 hrs 16 mins (100.0%)
 
-✍️ 14,600 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 15,050 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 18,976,919 Input Tokens, 3,513,842 Output Tokens
+🔤 19,549,367 Input Tokens, 3,813,678 Output Tokens
 
-💵 $3561.46 Estimated AI Cost This Week
+💵 $3631.95 Estimated AI Cost This Week
 
-🧠 91 AI Sessions, 204 AI Prompts
+🧠 92 AI Sessions, 203 AI Prompts
 
 Ember                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
@@ -172,7 +172,7 @@ Savant                   0 lines             ░░░░░░░░░░░�
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 1,403 characters per prompt
+📄 Detailed Prompter — average 1,412 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -194,7 +194,7 @@ Java                     4 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/gauravyad69/gauravyad69/main/assets/bar_graph.png)
 
 
- Last Updated on 17/12/2026 22:24:02 UTC
+ Last Updated on 18/12/2026 22:18:16 UTC
 <!--END_SECTION:waka-->
 </div>
 ---
