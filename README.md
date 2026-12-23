@@ -130,49 +130,48 @@ Sunday                   534 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Kathmandu
 
 💬 Programming Languages: 
-Other                    1 hr 29 mins        ██████░░░░░░░░░░░░░░░░░░░   23.55 % 
-Image (jpeg)             47 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.49 % 
-PHP                      46 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.10 % 
-Image (png)              42 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.18 % 
-Markdown                 38 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.15 % 
+Other                    1 hr 27 mins        ██████░░░░░░░░░░░░░░░░░░░   24.37 % 
+Image (jpeg)             47 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.26 % 
+Image (png)              42 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.87 % 
+PHP                      38 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.82 % 
+Markdown                 38 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.66 % 
 
 🔥 Editors: 
-Opencode Cli             5 hrs 32 mins       ██████████████████████░░░   87.29 % 
-OpenCode                 46 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.28 % 
-Copilot                  1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.31 % 
-Copilot CLI              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.12 % 
+Opencode Cli             5 hrs 13 mins       ██████████████████████░░░   87.45 % 
+OpenCode                 43 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.09 % 
+Copilot                  1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.33 % 
+Copilot CLI              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
 
 🐱‍💻 Projects: 
-mrhell                   3 hrs 36 mins       ██████████████░░░░░░░░░░░   56.70 % 
-karkhoj                  2 hrs 36 mins       ██████████░░░░░░░░░░░░░░░   41.09 % 
-object-recognition       4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.19 % 
-erp                      2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.59 % 
-blackhole                1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.43 % 
+mrhell                   3 hrs 36 mins       ███████████████░░░░░░░░░░   60.19 % 
+karkhoj                  2 hrs 16 mins       ██████████░░░░░░░░░░░░░░░   38.08 % 
+object-recognition       4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.26 % 
+blackhole                1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.46 % 
+Unknown Project          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 💻 Operating System: 
-Linux                    6 hrs 21 mins       █████████████████████████   100.00 % 
+Linux                    5 hrs 58 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 21 mins (100.0%)
+⏱ AI Coding Time: 5 hrs 58 mins (100.0%)
 
-✍️ 1,512 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 1,464 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 5,117,553 Input Tokens, 1,077,599 Output Tokens
+🔤 3,791,424 Input Tokens, 1,023,128 Output Tokens
 
-💵 $326.01 Estimated AI Cost This Week
+💵 $301.39 Estimated AI Cost This Week
 
-🧠 16 AI Sessions, 65 AI Prompts
+🧠 14 AI Sessions, 61 AI Prompts
 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Ember                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 138 characters per prompt
+📝 Concise Prompter — average 146 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -194,7 +193,7 @@ Java                     4 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/gauravyad69/gauravyad69/main/assets/bar_graph.png)
 
 
- Last Updated on 22/12/2026 23:27:41 UTC
+ Last Updated on 23/12/2026 23:23:57 UTC
 <!--END_SECTION:waka-->
 </div>
 ---
