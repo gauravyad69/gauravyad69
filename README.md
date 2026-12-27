@@ -85,9 +85,9 @@
 <div align="center">
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-459%20hrs%2014%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-459%20hrs%2015%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-298%20hrs%2025%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-298%20hrs%2039%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
@@ -130,41 +130,39 @@ Sunday                   534 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Kathmandu
 
 💬 Programming Languages: 
-Image (png)              6 hrs 53 mins       ███████████░░░░░░░░░░░░░░   43.25 % 
-Python                   2 hrs 16 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.31 % 
-Other                    2 hrs 13 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.95 % 
-Image (jpeg)             1 hr 13 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.68 % 
-HTML                     1 hr 5 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   06.89 % 
+Image (png)              6 hrs 38 mins       █████████████░░░░░░░░░░░░   52.05 % 
+Python                   1 hr 58 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.51 % 
+Other                    1 hr 32 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.05 % 
+HTML                     1 hr 6 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.63 % 
+Image (jpeg)             46 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.07 % 
 
 🔥 Editors: 
-Opencode Cli             13 hrs 39 mins      █████████████████████░░░░   85.82 % 
-OpenCode                 2 hrs 13 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.01 % 
-Copilot                  1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
-Copilot CLI              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
+Opencode Cli             10 hrs 46 mins      █████████████████████░░░░   84.39 % 
+OpenCode                 1 hr 59 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.61 % 
 
 🐱‍💻 Projects: 
-mrhell                   10 hrs 19 mins      ████████████████░░░░░░░░░   64.89 % 
-gastihangyss             3 hrs 20 mins       █████░░░░░░░░░░░░░░░░░░░░   20.97 % 
-karkhoj                  1 hr 24 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.87 % 
-data                     31 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.26 % 
-object-recognition       17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.80 % 
+mrhell                   8 hrs 26 mins       █████████████████░░░░░░░░   66.18 % 
+gastihangyss             3 hrs 20 mins       ███████░░░░░░░░░░░░░░░░░░   26.15 % 
+data                     31 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.06 % 
+object-recognition       17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.25 % 
+karkhoj                  9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.26 % 
 
 💻 Operating System: 
-Linux                    15 hrs 55 mins      █████████████████████████   100.00 % 
+Linux                    12 hrs 45 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 15 hrs 55 mins (100.0%)
+⏱ AI Coding Time: 12 hrs 45 mins (100.0%)
 
-✍️ 6,497 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 6,224 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 18,701,167 Input Tokens, 3,602,003 Output Tokens
+🔤 17,203,449 Input Tokens, 3,085,104 Output Tokens
 
-💵 $558.95 Estimated AI Cost This Week
+💵 $402.63 Estimated AI Cost This Week
 
-🧠 19 AI Sessions, 130 AI Prompts
+🧠 12 AI Sessions, 102 AI Prompts
 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
@@ -172,8 +170,8 @@ Haiku                    0 lines             ░░░░░░░░░░░�
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 286 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
+📝 Concise Prompter — average 310 characters per prompt
+🔁 Iterative Prompter — average 8 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
@@ -194,7 +192,7 @@ Java                     4 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/gauravyad69/gauravyad69/main/assets/bar_graph.png)
 
 
- Last Updated on 26/12/2026 22:15:22 UTC
+ Last Updated on 27/12/2026 22:35:06 UTC
 <!--END_SECTION:waka-->
 </div>
 ---
